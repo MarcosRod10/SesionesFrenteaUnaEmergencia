@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506183522D5QN1E</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506183522FHQLBA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Elaboración del eXelearning “SdA Propuesta para el alumnado”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marcos Rodríguez González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778085237776</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moua1hyv-mexuwyrss</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>FRENTE A UNA EMERGENCIA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FRENTE A UNA EMERGENCIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>FRENTE A UNA EMERGENCIA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hyv-mexuwyrss</odePageId>
+      <odeBlockId>block-1777478592746-su1taihbi</odeBlockId>
+      <blockName>FRENTE A UNA EMERGENCIA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hyv-mexuwyrss</odePageId>
+          <odeBlockId>block-1777478592746-su1taihbi</odeBlockId>
+          <odeIdeviceId>idevice-1777478592742-thgv4f8b5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué vamos a aprender en esta nueva situación de aprendizaje?</p>
+<p><br /></p>
+<p>Los primeros auxilios son las medidas inmediatas que tomamos para asistir a alguien tras un accidente antes de que llegue la ayuda médica profesional. Su objetivo no es sustituir al médico, sino actuar con serenidad, asegurar la zona y alertar a los expertos.</p>
+<p>En las siguientes clases aprenderás a identificar riesgos y actuar ante heridas, quemaduras o desmayos; dominar la cadena de supervivencia o garantizar la seguridad propia y la del accidentado.</p>
+<p>Saber reaccionar no es solo una responsabilidad: es la capacidad de salvar una vida cuando el tiempo es el factor más crítico.</p>
+<p>Pero.... ¿Cómo evaluaremos todo esto?</p>
+<p>Durante las 3 primeras clases se trabajarán diferentes contenidos teórico-prácticos mientras que en las clases 4 y 5 se llevarán a acabo dos actividades de evaluación. La primera consistirá en el desarrollo de una infografía que detalle cómo realizar una técnica de primeros auxilios, mientras que la segunda consistirá en realizar un videotutorial que permita actuar frente a una emergencia determinada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777478592742-thgv4f8b5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué vamos a aprender en esta nueva situación de aprendizaje?</p>\n<p><br /></p>\n<p>Los primeros auxilios son las medidas inmediatas que tomamos para asistir a alguien tras un accidente antes de que llegue la ayuda médica profesional. Su objetivo no es sustituir al médico, sino actuar con serenidad, asegurar la zona y alertar a los expertos.</p>\n<p>En las siguientes clases aprenderás a identificar riesgos y actuar ante heridas, quemaduras o desmayos; dominar la cadena de supervivencia o garantizar la seguridad propia y la del accidentado.</p>\n<p>Saber reaccionar no es solo una responsabilidad: es la capacidad de salvar una vida cuando el tiempo es el factor más crítico.</p>\n<p>Pero.... ¿Cómo evaluaremos todo esto?</p>\n<p>Durante las 3 primeras clases se trabajarán diferentes contenidos teórico-prácticos mientras que en las clases 4 y 5 se llevarán a acabo dos actividades de evaluación. La primera consistirá en el desarrollo de una infografía que detalle cómo realizar una técnica de primeros auxilios, mientras que la segunda consistirá en realizar un videotutorial que permita actuar frente a una emergencia determinada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hz7-qn5sc75zv</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>SESIÓN 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hz7-qn5sc75zv</odePageId>
+      <odeBlockId>block-1777479791753-z2u845lu6</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hz7-qn5sc75zv</odePageId>
+          <odeBlockId>block-1777479791753-z2u845lu6</odeBlockId>
+          <odeIdeviceId>idevice-1777479791750-36e3qbj23</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La primera parte de la clase se basa en una explicación teórica de cómo actuar frente a diversas situaciones.</p>
+<p>Además, incido mucho en la explicación del Protocolo PAS (Proteger, Avisar y Socorrer), ejemplificado en un accidente de coche o como socorrista en una playa. Recalco a mi alumnado la importancia de seguir el protocolo en todas las situaciones que trabajemos.</p>
+<p>A continuación les pregunto si saben lo que significan las siglas SVB: Soporte Vital Básico. Se refieren al conjunto de actuaciones que cualquier persona puede realizar ante una situación de emergencia, especialmente cuando alguien no responde o no respira.</p>
+<p><strong>SITUACIONES</strong></p>
+<p><strong><em>Persona inconsciente que respira</em></strong></p>
+<p>En primer lugar, valorar la consciencia. ¿Estás bien? Si no responde llamar al 112 y seguir los pasos marcados. Comprobar si responde a estímulos dolorosos apretando al comienzo de la uña o en la zona del trapecio. ¿Respira? Realizamos la maniobra frente-mentón y aplicamos la técnica VOS (Ver, Oír y Sentir). En el caso de que respire, lo colocamos en posición lateral de seguridad, PLS, hasta que lleguen los servicios sanitarios</p>
+<p><em><strong>OVACE. Atragantamiento.</strong></em></p>
+<p>En el caso de que todavía pueda hablar algo debemos animarle a toser. En caso contrario, debemos realizar 5 golpes interescapulares con la mano abierta y con la persona ligeramente inclinada hacia delante. Si aun persiste el problema aplicamos la maniobra de Heimlich colocando correctamente las manos y haciendo presión hacia dentro y hacia arriba. Si estuviéramos solos, tendríamos que buscar una arista de una mesa o una silla para ejercer la presión.</p>
+<p><em><strong>Ataque epiléptico</strong></em></p>
+<p>Es importante apartar todos los obstáculos que hay cerca para que no choque y proteger la cabeza con algún material con el objetivo de que no se haga daño contra el suelo. Dejamos que pasen las convulsiones. Tras ello, valoramos consciencia, respiración y, si todo está bien, colocamos en PLS.</p>
+<p><em><strong>Intoxicación</strong></em></p>
+<p>En primer lugar, llamar al 112. Comprobar constantes y colocar en PLS para que la lengua no tape la vía aérea y favorecer la salida del vómito. Importante, no forzar el vómito, no meter nada en la boca de la víctima y esperar que lleguen los servicios de emergencia.</p>
+<p></p>
+<p>Parte práctica de la sesión.</p>
+<p>En pequeños grupos, ponemos en práctica las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777479791750-36e3qbj23","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La primera parte de la clase se basa en una explicación teórica de cómo actuar frente a diversas situaciones.</p>\n<p>Además, incido mucho en la explicación del Protocolo PAS (Proteger, Avisar y Socorrer), ejemplificado en un accidente de coche o como socorrista en una playa. Recalco a mi alumnado la importancia de seguir el protocolo en todas las situaciones que trabajemos.</p>\n<p>A continuación les pregunto si saben lo que significan las siglas SVB: Soporte Vital Básico. Se refieren al conjunto de actuaciones que cualquier persona puede realizar ante una situación de emergencia, especialmente cuando alguien no responde o no respira.</p>\n<p><strong>SITUACIONES</strong></p>\n<p><strong><em>Persona inconsciente que respira</em></strong></p>\n<p>En primer lugar, valorar la consciencia. ¿Estás bien? Si no responde llamar al 112 y seguir los pasos marcados. Comprobar si responde a estímulos dolorosos apretando al comienzo de la uña o en la zona del trapecio. ¿Respira? Realizamos la maniobra frente-mentón y aplicamos la técnica VOS (Ver, Oír y Sentir). En el caso de que respire, lo colocamos en posición lateral de seguridad, PLS, hasta que lleguen los servicios sanitarios</p>\n<p><em><strong>OVACE. Atragantamiento.</strong></em></p>\n<p>En el caso de que todavía pueda hablar algo debemos animarle a toser. En caso contrario, debemos realizar 5 golpes interescapulares con la mano abierta y con la persona ligeramente inclinada hacia delante. Si aun persiste el problema aplicamos la maniobra de Heimlich colocando correctamente las manos y haciendo presión hacia dentro y hacia arriba. Si estuviéramos solos, tendríamos que buscar una arista de una mesa o una silla para ejercer la presión.</p>\n<p><em><strong>Ataque epiléptico</strong></em></p>\n<p>Es importante apartar todos los obstáculos que hay cerca para que no choque y proteger la cabeza con algún material con el objetivo de que no se haga daño contra el suelo. Dejamos que pasen las convulsiones. Tras ello, valoramos consciencia, respiración y, si todo está bien, colocamos en PLS.</p>\n<p><em><strong>Intoxicación</strong></em></p>\n<p>En primer lugar, llamar al 112. Comprobar constantes y colocar en PLS para que la lengua no tape la vía aérea y favorecer la salida del vómito. Importante, no forzar el vómito, no meter nada en la boca de la víctima y esperar que lleguen los servicios de emergencia.</p>\n<p></p>\n<p>Parte práctica de la sesión.</p>\n<p>En pequeños grupos, ponemos en práctica las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moua1hz7-qn5sc75zv</odePageId>
+      <odeBlockId>block-1777885913731-ulxj4zysn</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hz7-qn5sc75zv</odePageId>
+          <odeBlockId>block-1777885913731-ulxj4zysn</odeBlockId>
+          <odeIdeviceId>idevice-1777885913730-4aw4rakar</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header exe-udlContent-character-4"><h2 style="display:none;">Apoyo visual</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/OVACE.png" width="286" height="240" alt=""><img src="{{context_path}}/content/resources/Inconsciente que sí respira.png" width="286" height="239" alt=""><img src="{{context_path}}/content/resources/Intoxicación.png" width="288" height="241" alt=""><img src="{{context_path}}/content/resources/Ataque epiléptico.png" width="288" height="241" alt=""></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzd-ymv0wl13g</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>SESIÓN 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzd-ymv0wl13g</odePageId>
+      <odeBlockId>block-1777480709134-mzmvl143k</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzd-ymv0wl13g</odePageId>
+          <odeBlockId>block-1777480709134-mzmvl143k</odeBlockId>
+          <odeIdeviceId>idevice-1777480709130-4gsnz4sfy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>De nuevo comenzamos la clase con una primera parte teórica: repaso y explicación de diversas situaciones.</p>
+<p>Recuerdo el uso del Protocolo PAS (Proteger, Avisar y Socorrer), el Soporte Vital Básico y las situaciones trabajadas en la clase anterior para luego dar pie a trabajar las nuevas situaciones.</p>
+<p><strong>SITUACIONES</strong></p>
+<p><em><strong>Persona inconsciente que no respira</strong></em></p>
+<p>En primer lugar, valorar la consciencia. ¿Estás bien? Si no responde llamar al 112 y seguir los pasos marcados. Comprobar si responde a estímulos dolorosos apretando al comienzo de la uña o en la zona del trapecio. ¿Respira? Realizamos la maniobra frente-mentón y aplicamos la técnica VOS (Ver, Oír y Sentir). En el caso de que no respire, debemos empezar con la RCP, Reanimación Cardio Pulmonar, alternando 30 compresiones y 2 insuflaciones. Para las compresiones debemos buscar el esternón. Hay que colocar el talón de la mano justo donde termina, dos dedos por debajo, y entrelazar los dedos de la otra mano. Importante codos bien estirados. En las insuflaciones, fundamental maniobra frente mentón, tapar la nariz y sellar bien los labios. ¿Cuándo dejamos de hacer el RCP? En 3 situaciones, cuando recupera y vuelve a respirar, en el caso de que lleguen los servicios sanitarios o si contamos con el DESA</p>
+<p><em><strong>DESA</strong></em></p>
+<p>¿Cómo se emplea? Nos ponen las instrucciones claramente, pero hay que dejar claro dónde van las dos pegatinas. Una en el pectoral derecho y, la otra, justo debajo del pectoral izquierdo, en la zona de las costillas.</p>
+<p><em><strong>Desmayo</strong></em></p>
+<p>En el caso de sufrir un desmayo y la persona esté en el suelo, es fundamental colocarle las piernas para arriba para que vaya recuperando. Cuando esté mejor, podemos darle agua o algo de comida, pero solamente cuando recupere totalmente la consciencia y esté bien.</p>
+<p><em><strong>Golpe de calor</strong></em></p>
+<p>En primer lugar, buscar un sitio a la sombra para colocar a la persona y sentarle colocando la cabeza entre sus rodillas, que esté tranquilo. Para refrescar a la persona y bajar su temperatura corporal, podemos echar agua en las ingles, , muñecas, axilas o en la nuca, zonas por las que pasa bastante sangre y permitirán refrigerar el cuerpo.</p>
+<p><br /></p>
+<p>Parte práctica de la sesión.</p>
+<p>En pequeños grupos, ponemos en práctica las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777480709130-4gsnz4sfy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>De nuevo comenzamos la clase con una primera parte teórica: repaso y explicación de diversas situaciones.</p>\n<p>Recuerdo el uso del Protocolo PAS (Proteger, Avisar y Socorrer), el Soporte Vital Básico y las situaciones trabajadas en la clase anterior para luego dar pie a trabajar las nuevas situaciones.</p>\n<p><strong>SITUACIONES</strong></p>\n<p><em><strong>Persona inconsciente que no respira</strong></em></p>\n<p>En primer lugar, valorar la consciencia. ¿Estás bien? Si no responde llamar al 112 y seguir los pasos marcados. Comprobar si responde a estímulos dolorosos apretando al comienzo de la uña o en la zona del trapecio. ¿Respira? Realizamos la maniobra frente-mentón y aplicamos la técnica VOS (Ver, Oír y Sentir). En el caso de que no respire, debemos empezar con la RCP, Reanimación Cardio Pulmonar, alternando 30 compresiones y 2 insuflaciones. Para las compresiones debemos buscar el esternón. Hay que colocar el talón de la mano justo donde termina, dos dedos por debajo, y entrelazar los dedos de la otra mano. Importante codos bien estirados. En las insuflaciones, fundamental maniobra frente mentón, tapar la nariz y sellar bien los labios. ¿Cuándo dejamos de hacer el RCP? En 3 situaciones, cuando recupera y vuelve a respirar, en el caso de que lleguen los servicios sanitarios o si contamos con el DESA</p>\n<p><em><strong>DESA</strong></em></p>\n<p>¿Cómo se emplea? Nos ponen las instrucciones claramente, pero hay que dejar claro dónde van las dos pegatinas. Una en el pectoral derecho y, la otra, justo debajo del pectoral izquierdo, en la zona de las costillas.</p>\n<p><em><strong>Desmayo</strong></em></p>\n<p>En el caso de sufrir un desmayo y la persona esté en el suelo, es fundamental colocarle las piernas para arriba para que vaya recuperando. Cuando esté mejor, podemos darle agua o algo de comida, pero solamente cuando recupere totalmente la consciencia y esté bien.</p>\n<p><em><strong>Golpe de calor</strong></em></p>\n<p>En primer lugar, buscar un sitio a la sombra para colocar a la persona y sentarle colocando la cabeza entre sus rodillas, que esté tranquilo. Para refrescar a la persona y bajar su temperatura corporal, podemos echar agua en las ingles, , muñecas, axilas o en la nuca, zonas por las que pasa bastante sangre y permitirán refrigerar el cuerpo.</p>\n<p><br /></p>\n<p>Parte práctica de la sesión.</p>\n<p>En pequeños grupos, ponemos en práctica las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moua1hzd-ymv0wl13g</odePageId>
+      <odeBlockId>block-1777886511073-jlvel84e2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzd-ymv0wl13g</odePageId>
+          <odeBlockId>block-1777886511073-jlvel84e2</odeBlockId>
+          <odeIdeviceId>idevice-1777886511071-w3psbuk99</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header exe-udlContent-character-4"><h2 style="display:none;">Apoyo visual</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/Inconsciente no respira.png" width="287" height="241" alt=""><img src="{{context_path}}/content/resources/DESA.png" width="288" height="242" alt=""><img src="{{context_path}}/content/resources/Desmayo.png" width="290" height="242" alt=""><img src="{{context_path}}/content/resources/CALOR.png" width="338" height="280" alt=""></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzi-ybqnkc3v3</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>SESIÓN 3</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzi-ybqnkc3v3</odePageId>
+      <odeBlockId>block-1777540769758-3z75awngj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzi-ybqnkc3v3</odePageId>
+          <odeBlockId>block-1777540769758-3z75awngj</odeBlockId>
+          <odeIdeviceId>idevice-1777540769756-yd2j8wamp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Una vez más comenzamos la clase con una primera parte teórica donde vuelvo a incidir en conceptos trabajados en las dos sesiones anteriores. A continuación, comenzamos con nuevas situaciones de emergencia.</p>
+<p><strong>SITUACIONES</strong></p>
+<p><em><strong>Quemadura</strong></em></p>
+<p>Explicación de los 3 tipos de quemaduras existentes. Reaccionamos a la de grado 1. Por ejemplo, estoy cocinando y me salta aceite. Agua fría y después una pomada, nada de cosas raras como echar vinagre o pasta de dientes. En la de segundo grado suelen salir ampollas, recuerdo que no se deben explotar o quitar. Las de tercer grado son las más graves y suelen requerir de un injerto de piel.</p>
+<p><em><strong>Hemorragia</strong></em></p>
+<p>Una muy común, la hemorragia nasal, donde debemos inclinarnos hacia delante para facilitar la salida de la sangre. En muchos casos, siempre se nos ha dicho que pongamos la cabeza para atrás, lo que conlleva taponar la vía aérea. En el caso de un corte en el brazo, por ejemplo, debemos poner una gasa o toalla y ejercer presión. Si se empapa y tenemos que poner otra, siempre la colocamos encima, nunca quitamos la anterior. El brazo lo colocamos hacia arriba para favorecer que la hemorragia se corte. No se recomienda hacer un torniquete salvo en caso de vida o muerte, ya que cortar la circulación de esa manera va a provocar que perdamos la extremidad si se prolonga en el tiempo.</p>
+<p><em><strong>Picaduras</strong></em></p>
+<p>Abeja y avispa. La abeja nos deja el aguijón que debemos sacar con unas pinzas. Aplicar pomada.</p>
+<p>Medusa. Lavar con agua de mar, ya que el agua dulce irrita más la piel.</p>
+<p>Pez escorpión. Introducir el pie 20-30 minutos en agua caliente.</p>
+<p>Salvo que seas alérgico a alguna de estas picaduras, no tendrás mayor problema que un hinchazón, picor o molestia que irá desapareciendo con los días. Se puede aplicar pomada o hielo en el caso de que la inflamación sea muy grande.</p>
+<p><br />Parte práctica de la sesión.</p>
+<p>En pequeños grupos, ponemos en práctica todas las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777540769756-yd2j8wamp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Una vez más comenzamos la clase con una primera parte teórica donde vuelvo a incidir en conceptos trabajados en las dos sesiones anteriores. A continuación, comenzamos con nuevas situaciones de emergencia.</p>\n<p><strong>SITUACIONES</strong></p>\n<p><em><strong>Quemadura</strong></em></p>\n<p>Explicación de los 3 tipos de quemaduras existentes. Reaccionamos a la de grado 1. Por ejemplo, estoy cocinando y me salta aceite. Agua fría y después una pomada, nada de cosas raras como echar vinagre o pasta de dientes. En la de segundo grado suelen salir ampollas, recuerdo que no se deben explotar o quitar. Las de tercer grado son las más graves y suelen requerir de un injerto de piel.</p>\n<p><em><strong>Hemorragia</strong></em></p>\n<p>Una muy común, la hemorragia nasal, donde debemos inclinarnos hacia delante para facilitar la salida de la sangre. En muchos casos, siempre se nos ha dicho que pongamos la cabeza para atrás, lo que conlleva taponar la vía aérea. En el caso de un corte en el brazo, por ejemplo, debemos poner una gasa o toalla y ejercer presión. Si se empapa y tenemos que poner otra, siempre la colocamos encima, nunca quitamos la anterior. El brazo lo colocamos hacia arriba para favorecer que la hemorragia se corte. No se recomienda hacer un torniquete salvo en caso de vida o muerte, ya que cortar la circulación de esa manera va a provocar que perdamos la extremidad si se prolonga en el tiempo.</p>\n<p><em><strong>Picaduras</strong></em></p>\n<p>Abeja y avispa. La abeja nos deja el aguijón que debemos sacar con unas pinzas. Aplicar pomada.</p>\n<p>Medusa. Lavar con agua de mar, ya que el agua dulce irrita más la piel.</p>\n<p>Pez escorpión. Introducir el pie 20-30 minutos en agua caliente.</p>\n<p>Salvo que seas alérgico a alguna de estas picaduras, no tendrás mayor problema que un hinchazón, picor o molestia que irá desapareciendo con los días. Se puede aplicar pomada o hielo en el caso de que la inflamación sea muy grande.</p>\n<p><br />Parte práctica de la sesión.</p>\n<p>En pequeños grupos, ponemos en práctica todas las situaciones trabajadas, representando todos los pasos de forma correcta y resolviendo las dudas que aparezcan.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moua1hzi-ybqnkc3v3</odePageId>
+      <odeBlockId>block-1777886790864-uoy7kpkcn</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzi-ybqnkc3v3</odePageId>
+          <odeBlockId>block-1777886790864-uoy7kpkcn</odeBlockId>
+          <odeIdeviceId>idevice-1777886790862-31be4dbdb</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header exe-udlContent-character-4"><h2 style="display:none;">Apoyo Visual</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/QUEMADURA.png" width="289" height="242" alt=""><img src="{{context_path}}/content/resources/Hemorragia.png" width="289" height="242" alt=""><img src="{{context_path}}/content/resources/PICADUR.png" width="288" height="238" alt=""><img src="{{context_path}}/content/resources/PICADURA.png" width="287" height="241" alt=""></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzm-sk5ijf3jz</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>JUEGO: V o F</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>JUEGO: V o F</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>JUEGO: V o F</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>JUEGO: V o F</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzm-sk5ijf3jz</odePageId>
+      <odeBlockId>block-1777542073781-yb0x1k6i5</odeBlockId>
+      <blockName>Verdadero o falso</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzm-sk5ijf3jz</odePageId>
+          <odeBlockId>block-1777542073781-yb0x1k6i5</odeBlockId>
+          <odeIdeviceId>idevice-1777542073779-lq9vidub8</odeIdeviceId>
+          <odeIdeviceTypeName>trueorfalse</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-1777542073779-lq9vidub8" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"><p>Responde todas las preguntas del cuestionario.</p></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-1777542073779-lq9vidub8" id="tofPMainContainer-idevice-1777542073779-lq9vidub8">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1777542073779-lq9vidub8">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <p id="tofPPTime-idevice-1777542073779-lq9vidub8" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-1777542073779-lq9vidub8">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-1777542073779-lq9vidub8"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-1777542073779-lq9vidub8">
+                    <button  id="tofPStartGame-idevice-1777542073779-lq9vidub8" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-1777542073779-lq9vidub8">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-1777542073779-lq9vidub8">
+                    <button id="tofPCheckTest-idevice-1777542073779-lq9vidub8" type="button" class="btn btn-primary">Comprobar</button>
+                    <button id="tofRebootTest-idevice-1777542073779-lq9vidub8" type="button" class="btn btn-primary TOFP-EHidden">¡Prueba otra vez!</button>
+                </div>
+        </div> 
+        <div class="Games-BottonContainer">
+            <div class="Games-GetScore">
+                <input id="tofPSendScore-idevice-1777542073779-lq9vidub8" type="button" value="Guardar la puntuación" class="feedbackbutton Games-SendScore" style="display:none"/> <span class="Games-RepeatActivity"></span>
+            </div>
+        </div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1777542073779-lq9vidub8","typeGame":"TrueOrFalse","eXeGameInstructions":"<p>Responde todas las preguntas del cuestionario.</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgNoImage":"Pregunta sin imágenes","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgYouScore":"Su puntuación","msgAuthor":"Autoría","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgTypeGame":"Verdadero o falso","msgFeedback":"Retroalimentación","msgSuggestion":"Sugerencia","msgSolution":"Solución","msgQuestion":"Pregunta","msgTrue":"Verdadero","msgFalse":"Falso","msgOk":"Correcto","msgKO":"Incorrecto","msgShow":"Mostrar","msgHide":"Ocultar","msgCheck":"Comprobar","msgReboot":"¡Prueba otra vez!","msgScore":"Puntuación","msgWeight":"Peso","msgNext":"Siguiente","msgPrevious":"Anterior"},"questionsRandom":false,"percentageQuestions":100,"isTest":false,"time":0,"questionsGame":[{"question":"<p>Si una persona está inconsciente pero respira, debemos colocarla inmediatamente en Posición Lateral de Seguridad (PLS) mientras llega el 112.</p>","feedback":"<p>Tras comprobar que respira con la maniobra frente-mentón y la técnica VOS, la PLS es el paso correcto. </p>","suggestion":"","solution":1},{"question":"<p>Ante un atragantamiento (OVACE) donde la víctima no puede hablar ni toser, la primera acción es realizar la maniobra de Heimlich.</p>","feedback":"<p>Primero se deben dar 5 golpes interescapulares con la persona inclinada hacia delante; si esto falla, entonces se procede a la maniobra de Heimlich.</p>","suggestion":"","solution":0},{"question":"<p>Durante una reanimación cardiopulmonar (RCP), el ritmo correcto es alternar 30 compresiones torácicas con 2 insuflaciones.</p>","feedback":"<p>Esa es la secuencia estándar de la RCP explicada en la sesión 2.</p>\n<p> </p>\n<p><br /> </p>","suggestion":"","solution":1},{"question":"<p>En caso de una hemorragia nasal, se debe inclinar la cabeza hacia atrás para facilitar que la sangre deje de salir y no manche la ropa. </p>","feedback":"<p>Se debe inclinar la cabeza hacia delante para facilitar la salida de sangre; echarla hacia atrás podría taponar la vía aérea. </p>","suggestion":"","solution":0},{"question":"<p>Si sufres una picadura de medusa, lo más recomendable es lavar la zona afectada con agua de mar, ya que el agua dulce podría irritar más la piel.</p>","feedback":"<p>En clase se explicó con palabras textuales esta afirmación</p>","suggestion":"","solution":1}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","showSlider":false,"ideviceId":"idevice-1777542073779-lq9vidub8"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzq-2twmt2cip</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>SESIÓN 4: ActvdEv1</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 4: ActvdEv1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 4: ActvdEv1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>SESIÓN 4: ActvdEv1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzq-2twmt2cip</odePageId>
+      <odeBlockId>block-1777543147371-jngo4qn5e</odeBlockId>
+      <blockName>DISEÑO DE UNA INFOGRAFÍA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzq-2twmt2cip</odePageId>
+          <odeBlockId>block-1777543147371-jngo4qn5e</odeBlockId>
+          <odeIdeviceId>idevice-1777543147369-1z1wwfc2w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Debido a la casuística del grupo-clase (11 alumnos y alumnas en total), el alumnado será dividido en 3 grupos de tres y en una pareja. El acceso a un dispositivo de grabación y/o internet está asegurado por el centro debido a que todos y cada uno de los alumnos/as tienen un ChromeBook con el que trabajan en clase.</p>
+<p>¿Qué tenemos que hacer?</p>
+<p>Diseñar y elaborar una <strong>INFOGRAFÍA </strong>que ilustre cualquiera de las técnicas o protocolos que se han trabajado. Se recomienda el uso de Canva o PowerPoint para su elaboración, aunque se aceptan otras plataformas.</p>
+<p><br /></p>
+<p>La infografía contendrá tanto imágenes como texto y especificará paso a paso que se debe hacer.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777543147369-1z1wwfc2w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Debido a la casuística del grupo-clase (11 alumnos y alumnas en total), el alumnado será dividido en 3 grupos de tres y en una pareja. El acceso a un dispositivo de grabación y/o internet está asegurado por el centro debido a que todos y cada uno de los alumnos/as tienen un ChromeBook con el que trabajan en clase.</p>\n<p>¿Qué tenemos que hacer?</p>\n<p>Diseñar y elaborar una <strong>INFOGRAFÍA </strong>que ilustre cualquiera de las técnicas o protocolos que se han trabajado. Se recomienda el uso de Canva o PowerPoint para su elaboración, aunque se aceptan otras plataformas.</p>\n<p><br /></p>\n<p>La infografía contendrá tanto imágenes como texto y especificará paso a paso que se debe hacer.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moua1hzq-2twmt2cip</odePageId>
+      <odeBlockId>block-1777544039648-olhcjixj6</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzq-2twmt2cip</odePageId>
+          <odeBlockId>block-1777544039648-olhcjixj6</odeBlockId>
+          <odeIdeviceId>idevice-1777544039645-eh6i9hp1m</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Completa la siguiente rúbrica</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1777544039645-eh6i9hp1m%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22ORGANIZACI%D3N%22%2C%22CONTENIDO%22%2C%22DISE%D1O%22%5D%2C%22scores%22%3A%5B%224%20Excelente%22%2C%223%20Satisfactorio%22%2C%222%20Mejorable%22%2C%221%20Insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%223.33%22%2C%22text%22%3A%22Se%20muestran%20todos%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes.%20Se%20aprecia%20un%20buen%20reparto%20entre%20texto%20e%20im%E1genes.%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22Se%20muestran%20todos%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes.%20No%20se%20aprecia%20un%20equilibrio%20entre%20texto%20e%20im%E1genes.%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22Falta%20alguno%20de%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes%20y/o%20se%20encuentran%20desequilibrados%20en%20la%20infograf%EDa.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Los%20elementos%20est%E1n%20incompletos%20y/o%20la%20infograf%EDa%20se%20aprecia%20muy%20desequilibrada.%22%7D%5D%2C%5B%7B%22weight%22%3A%223.34%22%2C%22text%22%3A%22Se%20muestran%20con%20mucha%20claridad%20los%20diferentes%20pasos%20a%20seguir%20en%20la%20t%E9cnica%20o%20protocolo%20escogido.%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22Se%20muestran%20con%20bastante%20claridad%20la%20mayor%EDa%20de%20pasos%20a%20seguir%20en%20la%20t%E9cnica%20o%20protocolo%20escogido.%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22No%20aparecen%20todos%20los%20pasos%20o%20estos%20no%20se%20explican%20con%20claridad%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Falta%20alg%FAn%20paso%20o%20los%20indicados%20no%20se%20explican%20con%20claridad.%22%7D%5D%2C%5B%7B%22weight%22%3A%223.33%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20muy%20atractiva%2C%20mezcla%20diferentes%20colores%2C%20la%20letra%20es%20legible%20y%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20atractiva%2C%20mezcla%20diferentes%20colores%2C%20la%20letra%20es%20legible%20pero%20no%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22La%20infograf%EDa%20est%E1%20bien%2C%20no%20mezcla%20muchos%20colores%20o%20la%20letra%20no%20es%20legible%2C%20as%ED%20como%20no%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20muy%20mejorable%2C%20ni%20mezcla%20muchos%20colores%20ni%20la%20letra%20es%20legible%2C%20as%ED%20como%20no%20contiene%20diferentes%20elementos%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22ORGANIZACI%D3N%22%2C%22CONTENIDO%22%2C%22DISE%D1O%22%5D%2C%22scores%22%3A%5B%224%20Excelente%22%2C%223%20Satisfactorio%22%2C%222%20Mejorable%22%2C%221%20Insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%223.33%22%2C%22text%22%3A%22Se%20muestran%20todos%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes.%20Se%20aprecia%20un%20buen%20reparto%20entre%20texto%20e%20im%E1genes.%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22Se%20muestran%20todos%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes.%20No%20se%20aprecia%20un%20equilibrio%20entre%20texto%20e%20im%E1genes.%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22Falta%20alguno%20de%20los%20elementos%20propios%20de%20la%20infograf%EDa%3A%20autores%2C%20curso%2C%20t%EDtulo%2C%20t%E9cnica/protocolo%2C%20texto%20e%20im%E1genes%20y/o%20se%20encuentran%20desequilibrados%20en%20la%20infograf%EDa.%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Los%20elementos%20est%E1n%20incompletos%20y/o%20la%20infograf%EDa%20se%20aprecia%20muy%20desequilibrada.%22%7D%5D%2C%5B%7B%22weight%22%3A%223.34%22%2C%22text%22%3A%22Se%20muestran%20con%20mucha%20claridad%20los%20diferentes%20pasos%20a%20seguir%20en%20la%20t%E9cnica%20o%20protocolo%20escogido.%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22Se%20muestran%20con%20bastante%20claridad%20la%20mayor%EDa%20de%20pasos%20a%20seguir%20en%20la%20t%E9cnica%20o%20protocolo%20escogido.%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22No%20aparecen%20todos%20los%20pasos%20o%20estos%20no%20se%20explican%20con%20claridad%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22Falta%20alg%FAn%20paso%20o%20los%20indicados%20no%20se%20explican%20con%20claridad.%22%7D%5D%2C%5B%7B%22weight%22%3A%223.33%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20muy%20atractiva%2C%20mezcla%20diferentes%20colores%2C%20la%20letra%20es%20legible%20y%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%222.55%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20atractiva%2C%20mezcla%20diferentes%20colores%2C%20la%20letra%20es%20legible%20pero%20no%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%221.8%22%2C%22text%22%3A%22La%20infograf%EDa%20est%E1%20bien%2C%20no%20mezcla%20muchos%20colores%20o%20la%20letra%20no%20es%20legible%2C%20as%ED%20como%20no%20contiene%20diferentes%20elementos%22%7D%2C%7B%22weight%22%3A%221.25%22%2C%22text%22%3A%22La%20infograf%EDa%20es%20muy%20mejorable%2C%20ni%20mezcla%20muchos%20colores%20ni%20la%20letra%20es%20legible%2C%20as%ED%20como%20no%20contiene%20diferentes%20elementos%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E%22%2C%22visible-info%22%3Afalse%2C%22license%22%3A%22CC-BY-SA%22%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><p class="exe-rubrics-authorship sr-av"><span class="title"><em>Rúbrica de ejemplo (4x4)</em></span> <span class="license">(<a href="https://creativecommons.org/licenses/" rel="license nofollow noopener" target="_blank" title="Creative Commons CC-BY-SA">CC BY-SA</a>)</span></p><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzt-shga1c19u</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>SESIÓN 5: ActvdEv2</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 5: ActvdEv2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIÓN 5: ActvdEv2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzt-shga1c19u</odePageId>
+      <odeBlockId>block-1777546195934-t70fr63qr</odeBlockId>
+      <blockName>ELABORACIÓN VIDEO-TUTORIAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzt-shga1c19u</odePageId>
+          <odeBlockId>block-1777546195934-t70fr63qr</odeBlockId>
+          <odeIdeviceId>idevice-1777546195931-oqea0q37m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>De nuevo debido a la casuística del grupo-clase (11 alumnos y alumnas en total), el alumnado será dividido en 3 grupos de tres y en una pareja, diferentes de la clase anterior para que colaboren con otros compañeros/as. El acceso a un dispositivo de grabación y/o internet está asegurado por el centro debido a que todos y cada uno de los alumnos/as tienen un ChromeBook con el que trabajan en clase.</p>
+<p>¿Qué tenemos que hacer?</p>
+<p>Elaborar un video-tutorial que permita saber actuar ante una emergencia como las que se han trabajado durante las 3 primeras clases.</p>
+<p>En el video deben estar explicados todos los pasos necesarios para actuar, el nombre de las maniobras así como su aplicación correcta a la víctima.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777546195931-oqea0q37m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>De nuevo debido a la casuística del grupo-clase (11 alumnos y alumnas en total), el alumnado será dividido en 3 grupos de tres y en una pareja, diferentes de la clase anterior para que colaboren con otros compañeros/as. El acceso a un dispositivo de grabación y/o internet está asegurado por el centro debido a que todos y cada uno de los alumnos/as tienen un ChromeBook con el que trabajan en clase.</p>\n<p>¿Qué tenemos que hacer?</p>\n<p>Elaborar un video-tutorial que permita saber actuar ante una emergencia como las que se han trabajado durante las 3 primeras clases.</p>\n<p>En el video deben estar explicados todos los pasos necesarios para actuar, el nombre de las maniobras así como su aplicación correcta a la víctima.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moua1hzt-shga1c19u</odePageId>
+      <odeBlockId>block-1777546381691-f7e6ayzfs</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzt-shga1c19u</odePageId>
+          <odeBlockId>block-1777546381691-f7e6ayzfs</odeBlockId>
+          <odeIdeviceId>idevice-1777546381689-7tql84gcl</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="rubric-IDevice"><div class="exe-rubrics-instructions gameQP-instructions"><p>Completa la siguiente rúbrica</p></div><div class="rubric"><div class="exe-rubrics-DataGame js-hidden">%7B%22typeGame%22%3A%22Rubric%22%2C%22version%22%3A2%2C%22id%22%3A%22idevice-1777546381689-7tql84gcl%22%2C%22table%22%3A%7B%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Contenido%20y%20vocabulario%22%2C%22Grabaci%F3n%20y%20edici%F3n%22%5D%2C%22scores%22%3A%5B%224%20Excelente%22%2C%22%B7%20Satisfactorio%22%2C%222%20mejorable%22%2C%221%20Insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%225%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20con%20profundidad%20y%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20%20y%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%2C%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20pero%20no%20utilizan%20un%20lenguaje%20espec%EDfico%20o%20inclusivo.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20mejorable%2C%20no%20detallan%20todos%20los%20pasos%20a%20seguir%20ni%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%5D%2C%5B%7B%22weight%22%3A%225%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20y%20escucha%20perfectamente%2C%20se%20aprecian%20varios%20cortes%20y%20la%20edici%F3n%20se%20ve%20trabajada%20utilizando%20transiciones%20y%20letra.%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20y%20escucha%20perfectamente%2C%20se%20aprecian%20algunos%20cortes%20pero%20la%20edici%F3n%20no%20se%20ve%20muy%20trabajada%2C%20pocas%20transiciones%20o%20letra.%22%7D%2C%7B%22weight%22%3A%223%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20pero%20no%20se%20escucha%20perfectamente%2C%20apenas%20hay%20cortes%20y%20la%20edici%F3n%20no%20se%20ve%20muy%20trabajada%2C%20sin%20transiciones.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22La%20grabaci%F3n%20ni%20se%20ve%20ni%20se%20escucha%20perfectamente%2C%20apenas%20hay%20o%20ni%20existen%20cortes%20y%20la%20edici%F3n%20no%20se%20ve%20trabajada.%22%7D%5D%5D%7D%2C%22title%22%3A%22R%FAbrica%20de%20ejemplo%20%284x4%29%22%2C%22categories%22%3A%5B%22Contenido%20y%20vocabulario%22%2C%22Grabaci%F3n%20y%20edici%F3n%22%5D%2C%22scores%22%3A%5B%224%20Excelente%22%2C%22%B7%20Satisfactorio%22%2C%222%20mejorable%22%2C%221%20Insuficiente%22%5D%2C%22descriptions%22%3A%5B%5B%7B%22weight%22%3A%225%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20con%20profundidad%20y%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20%20y%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%2C%7B%22weight%22%3A%223%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20correcto%2C%20detallan%20todos%20los%20pasos%20a%20seguir%20pero%20no%20utilizan%20un%20lenguaje%20espec%EDfico%20o%20inclusivo.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22El%20contenido%20que%20se%20muestra%20es%20mejorable%2C%20no%20detallan%20todos%20los%20pasos%20a%20seguir%20ni%20utilizan%20un%20lenguaje%20espec%EDfico%20e%20inclusivo.%22%7D%5D%2C%5B%7B%22weight%22%3A%225%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20y%20escucha%20perfectamente%2C%20se%20aprecian%20varios%20cortes%20y%20la%20edici%F3n%20se%20ve%20trabajada%20utilizando%20transiciones%20y%20letra.%22%7D%2C%7B%22weight%22%3A%224%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20y%20escucha%20perfectamente%2C%20se%20aprecian%20algunos%20cortes%20pero%20la%20edici%F3n%20no%20se%20ve%20muy%20trabajada%2C%20pocas%20transiciones%20o%20letra.%22%7D%2C%7B%22weight%22%3A%223%22%2C%22text%22%3A%22La%20grabaci%F3n%20se%20ve%20pero%20no%20se%20escucha%20perfectamente%2C%20apenas%20hay%20cortes%20y%20la%20edici%F3n%20no%20se%20ve%20muy%20trabajada%2C%20sin%20transiciones.%22%7D%2C%7B%22weight%22%3A%222%22%2C%22text%22%3A%22La%20grabaci%F3n%20ni%20se%20ve%20ni%20se%20escucha%20perfectamente%2C%20apenas%20hay%20o%20ni%20existen%20cortes%20y%20la%20edici%F3n%20no%20se%20ve%20trabajada.%22%7D%5D%5D%2C%22instructions%22%3A%22%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E%22%2C%22visible-info%22%3Afalse%2C%22i18n%22%3A%7B%22rubric%22%3A%22R%FAbrica%22%2C%22activity%22%3A%22Actividad%22%2C%22name%22%3A%22Nombre%22%2C%22date%22%3A%22Fecha%22%2C%22score%22%3A%22Puntuaci%F3n%22%2C%22notes%22%3A%22Notas%22%2C%22download%22%3A%22Descargar%22%2C%22msgDelete%22%3A%22%BFSeguro%20que%20desea%20borrar%20todos%20los%20campos%20del%20formulario%3F%22%2C%22reset%22%3A%22Reiniciar%22%2C%22print%22%3A%22Imprimir%22%2C%22apply%22%3A%22Aplicar%22%2C%22newWindow%22%3A%22Ventana%20nueva%22%2C%22msgEndGameScore%22%3A%22Completa%20la%20r%FAbrica%20antes%20de%20guardar%20tu%20puntuaci%F3n.%22%2C%22msgScoreScorm%22%3A%22La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20%20de%20un%20paquete%20SCORM.%22%2C%22msgOnlySaveScore%22%3A%22%A1Solo%20puede%20guardar%20la%20puntuaci%F3n%20una%20vez%21%22%2C%22msgYouScore%22%3A%22Su%20puntuaci%F3n%22%2C%22msgOnlySaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20despu%E9s%20de%20cada%20cambio.%20Solo%20puedes%20completarla%20una%20vez.%22%2C%22msgSaveAuto%22%3A%22Tu%20puntuaci%F3n%20se%20guardar%E1%20autom%E1ticamente%20despu%E9s%20de%20cada%20cambio.%22%2C%22msgSeveralScore%22%3A%22Puede%20guardar%20la%20puntuaci%F3n%20tantas%20veces%20como%20quiera%22%2C%22msgYouLastScore%22%3A%22La%20%FAltima%20puntuaci%F3n%20guardada%20es%22%2C%22msgActityComply%22%3A%22Ya%20ha%20realizado%20esta%20actividad.%22%2C%22msgPlaySeveralTimes%22%3A%22Puede%20realizar%20esta%20actividad%20cuantas%20veces%20quiera%22%2C%22msgScore%22%3A%22Puntuaci%F3n%22%2C%22msgWeight%22%3A%22Peso%22%7D%2C%22isScorm%22%3A0%2C%22textButtonScorm%22%3A%22Guardar%20la%20puntuaci%F3n%22%2C%22repeatActivity%22%3Atrue%2C%22weighted%22%3A100%7D</div><ul class="exe-rubrics-strings"><li class="rubric">Rúbrica</li><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="download">Descargar</li><li class="msgDelete">¿Seguro que desea borrar todos los campos del formulario?</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li><li class="msgEndGameScore">Completa la rúbrica antes de guardar tu puntuación.</li><li class="msgScoreScorm">La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.</li><li class="msgOnlySaveScore">¡Solo puede guardar la puntuación una vez!</li><li class="msgYouScore">Su puntuación</li><li class="msgOnlySaveAuto">Tu puntuación se guardará después de cada cambio. Solo puedes completarla una vez.</li><li class="msgSaveAuto">Tu puntuación se guardará automáticamente después de cada cambio.</li><li class="msgSeveralScore">Puede guardar la puntuación tantas veces como quiera</li><li class="msgYouLastScore">La última puntuación guardada es</li><li class="msgActityComply">Ya ha realizado esta actividad.</li><li class="msgPlaySeveralTimes">Puede realizar esta actividad cuantas veces quiera</li><li class="msgScore">Puntuación</li><li class="msgWeight">Peso</li></ul></div><div class="exe-rubrics-richtext-data sr-av"><span class="exe-rubrics-instructions-data">%3Cp%3ECompleta%20la%20siguiente%20r%FAbrica%3C/p%3E</span><span class="exe-rubrics-text-after-data"></span></div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzw-0xvue42by</odePageId>
+  <odeParentPageId>page-moua1hyv-mexuwyrss</odeParentPageId>
+  <pageName>DICCIONARIO DE TÉRMINOS</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DICCIONARIO DE TÉRMINOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DICCIONARIO DE TÉRMINOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzw-0xvue42by</odePageId>
+      <odeBlockId>block-1777541127192-2i1eg3o0z</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzw-0xvue42by</odePageId>
+          <odeBlockId>block-1777541127192-2i1eg3o0z</odeBlockId>
+          <odeIdeviceId>idevice-1777541127191-2i26c0r5j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Términos trabajados en clase ordenados cronológicamente:</strong></p>
+<p>Protocolo PAS: Proteger, Avisar y Socorrer.</p>
+<p>SVB: Soporte Vital Básico.</p>
+<p>VOS: Ver, Oír y Sentir la respiración.</p>
+<p>PLS: Posición Lateral de Seguridad.</p>
+<p>OVACE: Obstrucción de la Vía Aérea por Cuerpo Extraño.</p>
+<p>RCP: Reanimación Cardio Pulmonar.</p>
+<p>DESA: Desfibrilador Externo Semiautomático.</p>
+<p>DEA: Desfibrilador Externo Automático</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777541127191-2i26c0r5j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Términos trabajados en clase ordenados cronológicamente:</strong></p>\n<p>Protocolo PAS: Proteger, Avisar y Socorrer.</p>\n<p>SVB: Soporte Vital Básico.</p>\n<p>VOS: Ver, Oír y Sentir la respiración.</p>\n<p>PLS: Posición Lateral de Seguridad.</p>\n<p>OVACE: Obstrucción de la Vía Aérea por Cuerpo Extraño.</p>\n<p>RCP: Reanimación Cardio Pulmonar.</p>\n<p>DESA: Desfibrilador Externo Semiautomático.</p>\n<p>DEA: Desfibrilador Externo Automático</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moua1hzx-90s2iv9vd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descargar el archivo fuente</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descargar el archivo fuente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descargar el archivo fuente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moua1hzx-90s2iv9vd</odePageId>
+      <odeBlockId>block-1777547160217-m4nnbn01d</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moua1hzx-90s2iv9vd</odePageId>
+          <odeBlockId>block-1777547160217-m4nnbn01d</odeBlockId>
+          <odeIdeviceId>idevice-1777547160216-9bn0cn051</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Elaboración del eXelearning “SdA Propuesta para el alumnado”</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Marcos Rodríguez González</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
